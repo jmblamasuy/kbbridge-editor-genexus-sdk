@@ -1,0 +1,8 @@
+node_modules/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Build output is committed so the package can be vendored without building.
+# If you prefer to publish builds only via Releases, uncomment the next line.
+# out/

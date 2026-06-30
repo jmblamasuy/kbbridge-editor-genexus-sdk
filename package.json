@@ -1,0 +1,37 @@
+{
+  "name": "@kbbridge/genexus-sdk",
+  "version": "0.1.0",
+  "description": "Public SDK for building GeneXus pattern extensions for KB Editor (VS Code / VSCodium). Provides the PatternExtensionAPI surface and KB model types.",
+  "main": "out/index.js",
+  "types": "out/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -watch",
+    "clean": "rimraf out"
+  },
+  "keywords": [
+    "genexus",
+    "sdk",
+    "patterns",
+    "kb-editor",
+    "vscode",
+    "vscodium"
+  ],
+  "author": "PuntoExe (KBBridge)",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "rimraf": "^5.0.5"
+  },
+  "files": [
+    "out/**/*",
+    "src/**/*",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jmblamasuy/kbbridge-editor-genexus-sdk"
+  }
+}
