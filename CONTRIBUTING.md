@@ -9,7 +9,7 @@ compiled copy** of this SDK, correctness and backward compatibility matter a lot
 Open a GitHub issue describing:
 - The SDK version (`package.json` `version`).
 - The symptom and a minimal reproduction (ideally on top of the
-  `kbbridge-editor-pattern-starter`).
+  [`kbbridge-editor-pattern-starter`](https://github.com/jmblamasuy/kbbridge-editor-pattern-starter)).
 - Whether it is a type/contract issue (`.d.ts`) or a runtime issue (`out/*.js`).
 
 ## Submitting fixes
@@ -19,7 +19,7 @@ Open a GitHub issue describing:
 3. `npm run build` (must produce `out/` with **no** type errors).
 4. Keep the **public surface stable**: do not rename or remove exported members without a
    major version bump. Additive changes (new optional members) are preferred.
-5. Update `CHANGELOG.md`.
+5. Update [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Releasing
 

@@ -54,7 +54,7 @@ Then import as usual:
 import { PatternExtensionAPI, IPatternCustomTypeSupport } from '@kbbridge/genexus-sdk';
 ```
 
-The `kbbridge-editor-pattern-starter` and `kbbridge-editor-pattern-genexus-workwith` projects already ship a
+The [`kbbridge-editor-pattern-starter`](https://github.com/jmblamasuy/kbbridge-editor-pattern-starter) and [`kbbridge-editor-pattern-genexus-workwith`](https://github.com/jmblamasuy/kbbridge-editor-pattern-genexus-workwith) projects already ship a
 vendored copy and a `scripts/bundle-dependencies.js` that wires it into `node_modules` and
 `out/node_modules` for development and for the packaged `.vsix`.
 
@@ -68,9 +68,9 @@ npm run build      # tsc → out/
 ## Versioning & bug fixes
 
 This repository is the **canonical public home** of the SDK. If you find a bug while
-building your extension, please open an issue / PR here (see `CONTRIBUTING.md`); fixes are
+building your extension, please open an issue / PR here (see [`CONTRIBUTING.md`](CONTRIBUTING.md)); fixes are
 released here and you re-vendor the updated compiled output into your project.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see [`LICENSE`](LICENSE).
