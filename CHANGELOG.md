@@ -3,6 +3,15 @@
 All notable changes to `@kbbridge/genexus-sdk` are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-07-01
+
+### Added
+- Node icons: `IPatternEditorHelper.getNodeIcon(element, iconName?)` (optional). Lets a
+  pattern extension provide a node's icon as a self-contained resource — typically a `data:`
+  URI for icons that GeneXus declares as .NET assembly resources and therefore don't exist as
+  files on the client. KB Editor calls it after resolving the schema `Icon` as a file and
+  before its fallback; return `undefined` to fall through. Backward-compatible addition.
+
 ## [0.1.0] - 2026-06-30
 
 ### Added

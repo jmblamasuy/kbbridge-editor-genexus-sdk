@@ -1,6 +1,6 @@
 {
   "name": "@kbbridge/genexus-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Public SDK for building GeneXus pattern extensions for KB Editor (VS Code / VSCodium). Provides the PatternExtensionAPI surface and KB model types.",
   "main": "out/index.js",
   "types": "out/index.d.ts",
